@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "id": "e1",
+      "title": "Python Workshop",
+      "description": "Learn Python basics and hands-on coding.",
+      "date": "Mon, Dec 2, 2025",
+      "time": "10:00 AM",
+      "location": "Science Hall 201",
+      "capacity": 25,
+      "seatsRemaining": 24,
+      "tags": [
+        "python",
+        "coding"
+      ]
+    },
+    {
+      "id": "e2",
+      "title": "Intro to Node.js",
+      "description": "Beginner-friendly session covering Node.js fundamentals.",
+      "date": "Wed, Dec 10, 2025",
+      "time": "2:00 PM",
+      "location": "Computer Lab 102",
+      "capacity": 20,
+      "seatsRemaining": 20,
+      "tags": [
+        "nodejs",
+        "javascript"
+      ]
+    },
+    {
+      "id": "e3",
+      "title": "Cultural Meetup",
+      "description": "A fun social event with performances and activities.",
+      "date": "Fri, Dec 20, 2025",
+      "time": "5:00 PM",
+      "location": "Auditorium Hall",
+      "capacity": 25,
+      "seatsRemaining": 25,
+      "tags": [
+        "cultural",
+        "meetup"
+      ]
+    }
+  ],
+  "rsvps": [
+    {
+      "id": "r1764265173467",
+      "eventId": "e1",
+      "userId": "u1764265165449",
+      "status": "yes"
+    },
+    {
+      "id": "r1764282200013",
+      "eventId": "e1",
+      "userId": "u1764282184558",
+      "status": "no"
+    },
+    {
+      "id": "r1764282586561",
+      "eventId": "e2",
+      "userId": "u1764282184558",
+      "status": "no"
+    }
+  ],
+  "users": []
+}
